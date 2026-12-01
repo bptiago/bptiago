@@ -1,12 +1,12 @@
 <h2>👋 Hello there!</h2>
 
-<p>I'm Tiago, a Brazilian tech enthusiast and a dedicated iOS Software Engineer. I am also an Information Systems student at Pontifícia Universidade Católica do Paraná (PUCPR) and a member of PUCPR's Apple Developer Academy.
+<p>I'm Tiago, a Brazilian tech enthusiast and a dedicated iOS Software Engineer. I am also a last year Information Systems student at Pontifícia Universidade Católica do Paraná (PUCPR) and a member of PUCPR's Apple Developer Academy.
 <br><br>
-My main focus is developing iOS applications using SwiftUI, UIKit, and clean architectures, specially MVMM-C. I enjoy challenges that make me learn something new and creating products that make a difference.
+My main focus is developing iOS applications using SwiftUI, UIKit, and clean architectures, especially MVVM-C. I care about building scalable, well-structured solutions that follow software engineering best practices, and at the Academy I keep sharpening my technical, creative, and collaborative skills.
 <br><br>
-My background also includes experiences with automation and backend development, which gives me a solid foundation for understanding systems in depth.
+My background also includes backend development with Django and Express, RPA automation, building bots and scripts in Python and C# for financial ERP systems, managing virtual machines, and documenting complex processes. These experiences taught me to understand systems in depth, analyze workflows, and propose efficient solutions.
 <br><br>
-If you have any questions or would like to discuss potential collaborations, I'd be more than happy to connect!
+I enjoy challenges that make me learn something new and of my biggest interests currently is learning about data architecture and databases. If you have any questions or would like to discuss potential collaborations, I'd be more than happy to connect!
 </p>
 
 <h2>🌐 Socials:</h2>
